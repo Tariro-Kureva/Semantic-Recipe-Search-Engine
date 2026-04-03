@@ -3,7 +3,7 @@ Find recipes by flavor profile and cooking style — not just ingredients — us
 # 🍳 Find Recipes by How They Taste, Not Just What's In Them
 ### Semantic Recipe Recommendation Engine using SentenceTransformers
 
-> *Type "something warm and comforting with garlic" — and actually get it.*
+> *something warm and comforting with garlic" — and actually get it.*
 
 **Author:** Tariro Kureva | BAN 629-21
 
